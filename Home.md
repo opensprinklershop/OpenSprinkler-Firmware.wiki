@@ -14,6 +14,7 @@ OpenSprinkler ist ein quelloffener, webbasierter Bewässerungscontroller, der al
 
 | Seite | Beschreibung |
 |-------|-------------|
+| [So funktioniert's](So-funktionierts) | Überblick: Einsatzbereiche, Voraussetzungen und Schritt-für-Schritt-Einrichtung |
 | [[Schnellstart]] | Gerät anschließen, WLAN einrichten und in Betrieb nehmen (15 Minuten) |
 | [[Installation]] | Ausführliche Hardware-Installation: Verkabelung, Erweiterungen, Ethernet-Modul |
 | [[WLAN-Einrichtung]] | WiFi konfigurieren, Ethernet-Modul anschließen, statische IP einrichten |
@@ -33,6 +34,7 @@ OpenSprinkler ist ein quelloffener, webbasierter Bewässerungscontroller, der al
 |-------|-------------|
 | [[Analog-Sensor-API]] | Analogsensoren, ASB-Board, Modbus RS485 – vollständige API-Dokumentation |
 | [[Modbus-Sensoren]] | Truebner SMT100, Aquaflex, TH100 und weitere Modbus-Bodenfeuchtigkeitssensoren |
+| [Truebner Sensoren FAQ](Truebner-FAQ) | Fehlerbehebung bei Truebner Sensoren: Kabel, Spannung, Schnittstellen |
 | [[FYTA-Sensoren]] | FYTA Cloud-Pflanzensensoren einrichten und integrieren |
 | [[MQTT-Sensor]] | MQTT-Sensor konfigurieren und Daten empfangen |
 | [[Remote-Sensor]] | Entfernte OpenSprinkler-Sensoren und Relaiszustände einbinden |

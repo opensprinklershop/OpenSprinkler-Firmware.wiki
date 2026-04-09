@@ -3,7 +3,7 @@
 ---
 
 ## Einstieg
-- [[So-funktionierts|So funktioniert's]]
+- [So funktioniert's](So-funktionierts)
 - [[Schnellstart]]
 - [[Installation]]
 - [[WLAN-Einrichtung]]
@@ -17,7 +17,7 @@
 ## Sensoren
 - [[Analog-Sensor-API]]
 - [[Modbus-Sensoren]]
-- [[Truebner-FAQ|Truebner Sensoren FAQ]]
+- [Truebner Sensoren FAQ](Truebner-FAQ)
 - [[FYTA-Sensoren]]
 - [[MQTT-Sensor]]
 - [[Remote-Sensor]]
