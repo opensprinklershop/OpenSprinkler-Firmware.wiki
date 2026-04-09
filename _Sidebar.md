@@ -24,6 +24,8 @@
 - [[API-Referenz]]
 - [[MCP-Server]]
 - [[RainMaker]]
+- [[Heimautomatisierung]]
+- [[OpenHAB]]
 
 ## Hilfe
 - [[FAQ]]
