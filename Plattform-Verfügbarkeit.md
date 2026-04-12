@@ -36,7 +36,8 @@ Diese Seite gibt eine Übersicht, welche OpenSprinkler-Funktionen auf welcher Ha
 
 | Funktion | ESP32-C5 Zigbee | ESP32-C5 Matter | ESP8266 | OSPi |
 |:---------|:---:|:---:|:---:|:---:|
-| **WLAN** | ✅ WiFi 6 (2,4 GHz) | ✅ WiFi 6 (2,4 GHz) | ✅ WiFi 4 (2,4 GHz) | ✅ (über RPi) |
+| **WLAN 2,4 GHz** | ✅ WiFi 6 | ✅ WiFi 6 | ✅ WiFi 4 | ✅ (über RPi) |
+| **WLAN 5 GHz** | ✅ WiFi 6 | ✅ WiFi 6 | ❌ | ✅ (über RPi) |
 | **Ethernet** (W5500) | ✅ | ✅ | ✅ | ✅ (über RPi) |
 | **Bluetooth Low Energy (BLE)** | ✅ | ✅ | ❌ | ✅ (über RPi Bluetooth) |
 | **Zigbee** (IEEE 802.15.4) | ✅ | ❌ | ❌ | ❌ |
@@ -101,15 +102,15 @@ Diese Seite gibt eine Übersicht, welche OpenSprinkler-Funktionen auf welcher Ha
 
 ## Stromversorgung & Hardware
 
-| Funktion | ESP32-C5 Zigbee | ESP32-C5 Matter | ESP8266 | OSPi |
-|:---------|:---:|:---:|:---:|:---:|
-| **AC-Betrieb** (24VAC) | ✅ | ✅ | ✅ | ✅ |
-| **DC-Betrieb** (6–24VDC) | ✅ | ✅ | ✅ | ❌ |
-| **Latch-Betrieb** (Latch-Ventile) | ✅ | ✅ | ✅ | ❌ |
-| **USB-C Power Delivery (PD/PPS/AVS)** | ✅ (v3.4 DC) | ✅ (v3.4 DC) | ❌ | ❌ |
-| **Strommessung** (Unter-/Überstrom) | ✅ | ✅ | ✅ | ❌ |
-| **RF-Sender** (433/315 MHz) | ✅ | ✅ | ✅ | ✅ |
-| **Erweiterungsboards** (Expander) | ✅ (bis 72) | ✅ (bis 72) | ✅ (bis 72) | ✅ (bis 200) |
+| Funktion | ESP32-C5 Zigbee | ESP32-C5 Matter | ESP8266 < v3.4 | ESP8266 v3.4 | OSPi |
+|:---------|:---:|:---:|:---:|:---:|:---:|
+| **AC-Betrieb** (24VAC) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **DC-Betrieb** (6–24VDC) | ✅ | ✅ | ✅ | ✅ | ❌ |
+| **Latch-Betrieb** (Latch-Ventile) | ✅ | ✅ | ✅ | ✅ | ❌ |
+| **USB-C Power Delivery (PD/PPS/AVS)** | ✅ | ✅ | ❌ | ✅ | ❌ |
+| **Strommessung** (Unter-/Überstrom) | ✅ | ✅ | ✅ | ✅ | ❌ |
+| **RF-Sender** (433/315 MHz) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Erweiterungsboards** (Expander) | ✅ (bis 72) | ✅ (bis 72) | ✅ (bis 72) | ✅ (bis 72) | ✅ (bis 200) |
 
 ---
 
