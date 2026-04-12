@@ -13,6 +13,7 @@
 - [[Bedienoberfläche]]
 - [[Programme]]
 - [[Optionen]]
+- [Benachrichtigungs-Ereignisse](Benachrichtigungs-Ereignisse)
 
 ## Sensoren
 - [[Analog-Sensor-API]]

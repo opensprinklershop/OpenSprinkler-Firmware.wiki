@@ -83,7 +83,7 @@ Die Startseite bietet eine Übersicht aller Zonen, den aktuellen Systemstatus un
 - **Zonenkarten** – Status jeder Zone
 - **Gerätestatus** – am unteren Rand
 
-Das **Glocken-Icon 🔔** (oben rechts) erscheint bei verfügbaren Benachrichtigungen.  
+Das **Glocken-Icon 🔔** (oben rechts) erscheint bei verfügbaren Benachrichtigungen.
 Das **Menü-Icon ☰** (oben links) öffnet das Seitenmenü.
 
 ### Gerätestatus-Fußzeile
@@ -112,11 +112,20 @@ Das Seitenmenü öffnen Sie jederzeit durch **Wischen von links nach rechts** od
 | **Konfiguration exportieren/importieren** | Einstellungen und Programme sichern oder wiederherstellen |
 | **Über** | App-Version, Firmware-Version und Hardware-Version anzeigen |
 | **Lokalisierung** | Anzeigesprache ändern |
-| **OpenSprinkler.com Login** | (Optional) Cloud-Synchronisation für Zonenfotos und Konfigurationssync |
+| **OpenSprinkler.com Login** | Cloud-Synchronisation für Zonenfotos und Konfigurationssync |
 | **Betrieb deaktivieren** | Zonenbetrieb deaktivieren (z. B. bei längerer Pause) |
 | **Passwort ändern** | Gerätepasswort ändern |
 | **OpenSprinkler neu starten** | Software-Neustart durchführen |
 | **Systemdiagnose** | Detaillierte Diagnosedaten: letzter Neustart, letzter Wetterabruf, OTC-Status |
+
+### Cloud-synchronisierte Funktionen
+
+Durch Anmeldung bei **OpenSprinkler.com** (Seitenmenü → OpenSprinkler.com Login) werden folgende Funktionen freigeschaltet:
+
+- **Zonenfotos:** Fotos für jede Zone hinterlegen, die in der App als Hintergrundbild der Zonenkarte angezeigt werden. Die Fotos werden über die Cloud auf allen Geräten synchronisiert.
+- **Konfigurationssync:** Geräteeinstellungen und Programme können automatisch in der Cloud gesichert und auf einem neuen Gerät wiederhergestellt werden (z. B. nach einem Controller-Ersatz).
+
+> 💡 Die Cloud-Synchronisation ist optional und funktioniert nur, wenn Sie aktiv angemeldet sind. Der Controller kann auch ohne Cloud-Login vollständig betrieben werden.
 
 ---
 
@@ -174,17 +183,25 @@ Das **Fußzeilenmenü** (Raster-Icon #️⃣, unten rechts) bietet schnellen Zug
 
 ## Zone manuell starten / stoppen
 
-**Starten**: Zonenkarte antippen → Laufzeit eingeben → Bestätigen.  
+**Starten**: Zonenkarte antippen → Laufzeit eingeben → Bestätigen.
 Falls eine andere Zone der **gleichen sequentiellen Gruppe** läuft, erscheint ein **„Sofort starten"**-Kontrollkästchen.
 
-**Stoppen**: Laufende Zonenkarte antippen → Bestätigen.  
+Wenn bereits Zonen laufen, erscheint eine **Planungsoption**:
+
+| Option | Verhalten |
+|--------|-----------|
+| **Anhängen** | Zone wird **nach** den bestehenden Zonen in die Warteschlange gestellt. |
+| **An den Anfang stellen** | Zone startet **sofort**, alle anderen werden **pausiert** (und nach Abschluss fortgesetzt). |
+| **Ersetzen** | Zone startet **sofort**, alle anderen laufenden Zonen werden **abgebrochen**. |
+
+**Stoppen**: Laufende Zonenkarte antippen → Bestätigen.
 Bei weiteren Zonen in der Warteschlange derselben Gruppe erscheint **„Verbleibende Zonen vorrücken"**.
 
 ---
 
 ## Regenverzögerung
 
-Über **Fußzeilenmenü → Regenverzögerung ändern** eine benutzerdefinierte Verzögerung (in Stunden) setzen.  
+Über **Fußzeilenmenü → Regenverzögerung ändern** eine benutzerdefinierte Verzögerung (in Stunden) setzen.
 Betroffene Zonen stoppen sofort. Zum Aufheben: Statusbalken unten klicken oder Verzögerung auf `0` setzen.
 
 ---
@@ -220,7 +237,26 @@ Zugriff: **Fußzeilenmenü → Protokolle anzeigen** (`Alt+L`)
 
 ## Einmal-Programm (Run-Once)
 
-**Fußzeilenmenü → Einmal-Programm** (`Alt+R`) startet ein **einmaliges** Programm ohne es dauerhaft zu speichern. Laufzeiten aus einem bestehenden Programm laden oder manuell eingeben.
+**Fußzeilenmenü → Einmal-Programm** (`Alt+R`) startet ein **einmaliges** Programm ohne es dauerhaft zu speichern. Hier können Sie:
+
+- **Voreingestellte Bewässerungszeiten** aus einem bestehenden Programm laden
+- Ein **Schnell-Testprogramm** starten
+- Die Bewässerungszeit für jede Station manuell anpassen
+- Wählen, ob die aktuelle **%-Bewässerung** angewendet werden soll
+
+Alle relevanten Zonenattribute werden angewendet (Master verwenden, Sequentielle Gruppe, Stationsverzögerung, Master Ein-/Aus-Einstellung).
+
+Wenn bereits Zonen laufen, erscheint eine **Planungsoption**:
+
+| Option | Verhalten |
+|--------|-----------|
+| **Anhängen** | Programm wird **nach** bestehenden Zonen ausgeführt. |
+| **An den Anfang stellen** | Programm startet **sofort**, andere Zonen werden **pausiert**. |
+| **Ersetzen** | Programm startet **sofort**, andere laufende Zonen werden **abgebrochen**. |
+
+> 💡 **Tipp – Programm über Controller-Tasten starten:** Halten Sie **B3** gedrückt, bis **„Run a Program"** erscheint, navigieren Sie mit **B3** durch die verfügbaren Programme und halten Sie **B3** gedrückt, um es zu starten.
+
+> 💡 **Tipp – Manuelles Programm erstellen:** Ein Programm, das nicht automatisch läuft, aber für manuelle Ausführung verfügbar bleibt: Erstellen Sie ein Programm und setzen Sie es als **Deaktiviert**.
 
 ---
 
@@ -228,5 +264,8 @@ Zugriff: **Fußzeilenmenü → Protokolle anzeigen** (`Alt+L`)
 
 - [[Programme]] – Bewässerungsprogramme erstellen und verwalten
 - [[Optionen]] – Alle Einstellungsoptionen im Detail
+- [Benachrichtigungs-Ereignisse](Benachrichtigungs-Ereignisse) – Konfigurierbare Benachrichtigungsereignisse
 - [[Installation]] – Hardware und Verkabelung
 - [[Troubleshooting]] – Probleme beheben
+
+📖 [opensprinklershop.de](https://opensprinklershop.de/)  |  💬 [Forum](https://opensprinkler.com/forums/)  |  🐛 [Issues](https://github.com/opensprinklershop/OpenSprinkler-Firmware/issues)  |  📦 [GitHub](https://github.com/opensprinklershop/OpenSprinkler-Firmware)

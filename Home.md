@@ -27,6 +27,7 @@ OpenSprinkler ist ein quelloffener, webbasierter Bewässerungscontroller, der al
 | [[Bedienoberfläche]] | Übersicht der Web-Benutzeroberfläche, LCD-Display und Tastensteuerung |
 | [[Programme]] | Bewässerungsprogramme erstellen, Zeitpläne und Wetterkorrekturen |
 | [[Optionen]] | Detaillierte Übersicht aller Controller-Einstellungen |
+| [Benachrichtigungs-Ereignisse](Benachrichtigungs-Ereignisse) | Alle 17 konfigurierbaren Benachrichtigungsereignisse (MQTT, E-Mail, IFTTT) |
 
 ### Sensoren & Erweiterungen
 
@@ -70,7 +71,7 @@ OpenSprinkler ist ein quelloffener, webbasierter Bewässerungscontroller, der al
 ### Strommodelle (v3.x)
 
 | Modell | Spannungsversorgung | Ventiltypen | Besonderheit |
-|--------|--------------------|-----------|-----------||
+|--------|--------------------|-----------|-----------| 
 | **AC** | 24VAC Transformator (Orange/Rot) | 24VAC Standardventile, Pumpenrelais | Einfachster Austausch bei vorhandener 24VAC-Verkabelung |
 | **DC** | 6–24VDC (Barrel-Jack / USB-C) | 24VAC + DC-Ventile (nicht schaltend) | Flexibel, netzunabhängig, solar-tauglich |
 | **Latch** | 6–24VDC (Barrel-Jack) | Nur Latchventile (polarisiert) | Für latching solenoids mit sehr niedrigem Haltestrom |
