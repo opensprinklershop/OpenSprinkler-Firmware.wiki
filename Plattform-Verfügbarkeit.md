@@ -107,7 +107,7 @@ Diese Seite gibt eine Übersicht, welche OpenSprinkler-Funktionen auf welcher Ha
 | **AC-Betrieb** (24VAC) | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **DC-Betrieb** (6–24VDC) | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **Latch-Betrieb** (Latch-Ventile) | ✅ | ✅ | ✅ | ✅ | ❌ |
-| **USB-C Power Delivery (PD/PPS/AVS)** | ✅ | ✅ | ❌ | ✅ | ❌ |
+| **USB-C Power Delivery (PD/PPS/AVS)** | ❌ | ❌ | ❌ | ✅ | ❌ |
 | **Strommessung** (Unter-/Überstrom) | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **RF-Sender** (433/315 MHz) | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Erweiterungsboards** (Expander) | ✅ (bis 72) | ✅ (bis 72) | ✅ (bis 72) | ✅ (bis 72) | ✅ (bis 200) |
