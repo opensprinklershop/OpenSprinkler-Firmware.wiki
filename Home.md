@@ -50,6 +50,12 @@ OpenSprinkler ist ein quelloffener, webbasierter Bewässerungscontroller, der al
 | [[Heimautomatisierung]] | Übersicht aller Heimautomatisierungs-Integrationen (MQTT, HA, Node-RED, IFTTT) |
 | [[OpenHAB]] | OpenHAB-Binding für OpenSprinkler einrichten |
 
+### Referenz
+
+| Seite | Beschreibung |
+|-------|-------------|
+| [Plattform-Verfügbarkeit](Plattform-Verfügbarkeit) | Welche Funktionen auf welcher Hardware verfügbar sind (ESP32-C5, ESP8266, OSPi) |
+
 ### Hilfe & Referenz
 
 | Seite | Beschreibung |

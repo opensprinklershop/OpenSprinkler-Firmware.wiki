@@ -30,6 +30,9 @@
 - [[Heimautomatisierung]]
 - [[OpenHAB]]
 
+## Referenz
+- [Plattform-Verfügbarkeit](Plattform-Verfügbarkeit)
+
 ## Hilfe
 - [[FAQ]]
 - [[Troubleshooting]]
