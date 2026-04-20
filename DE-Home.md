@@ -6,12 +6,12 @@
 
 | Sprache | Startseite |
 |---------|------------|
-| Deutsch | [[DE-Bedienoberfläche#bedienoberfläche|Deutsch]] |
-| English | [[EN-Bedienoberfläche#user-interface|English]] |
-| Français | [[FR-Bedienoberfläche#interface-utilisateur|Français]] |
-| Italiano | [[IT-Bedienoberfläche#interfaccia-utente|Italiano]] |
+| Deutsch | [Deutsch](DE-Bedienoberfläche#bedienoberfläche) |
+| English | [English](EN-Bedienoberfläche#user-interface) |
+| Français | [Français](FR-Bedienoberfläche#interface-utilisateur) |
+| Italiano | [Italiano](IT-Bedienoberfläche#interfaccia-utente) |
 
-**Direkter Einstieg:** [[DE-Bedienoberfläche#bedienoberfläche|Bedienoberfläche]]
+**Direkter Einstieg:** [Bedienoberfläche](DE-Bedienoberfläche#bedienoberfläche)
 
 Willkommen im offiziellen Wiki des **OpenSprinkler Firmware**-Projekts von [OpenSprinklerShop](https://opensprinklershop.de).
 

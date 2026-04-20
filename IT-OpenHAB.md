@@ -161,7 +161,7 @@ end
 - **Indice zona**: nella API OpenSprinkler l'indice è **base 0** – la zona 1 nella UI corrisponde all'indice 0 del binding.
 - **Hash password**: assicurati di usare l'hash MD5 della password, non la password in chiaro.
 - **Zone simultanee**: tieni conto delle impostazioni dei gruppi sequenziali in OpenSprinkler: alcune zone sono sequenziali per impostazione predefinita e non possono funzionare contemporaneamente.
-- **MQTT come alternativa**: per un'integrazione più semplice puoi usare anche [[IT-Heimautomatisierung#integrazione-mqtt|MQTT]], supportato nativamente da OpenSprinkler.
+- **MQTT come alternativa**: per un'integrazione più semplice puoi usare anche [MQTT](IT-Heimautomatisierung#integrazione-mqtt), supportato nativamente da OpenSprinkler.
 
 ---
 

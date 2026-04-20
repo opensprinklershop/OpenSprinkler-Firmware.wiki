@@ -153,7 +153,7 @@ After a factory reset, the default password is `opendoor`. There is **no usernam
 
 ### Reset Wi-Fi after changing router / SSID / password
 
-**Return to AP mode**: hold **B3**, then within 1–2 seconds press **B2** (like `Ctrl+C`). Confirm it. The controller starts in AP mode. Then follow [[EN-Schnellstart#step-7-wi-fi-reset-if-needed|Wi-Fi reset]] in the quick start guide.
+**Return to AP mode**: hold **B3**, then within 1–2 seconds press **B2** (like `Ctrl+C`). Confirm it. The controller starts in AP mode. Then follow [Wi-Fi reset](EN-Schnellstart#step-7-wi-fi-reset-if-needed) in the quick start guide.
 
 If that does not work: perform a factory reset (see below).
 
@@ -195,7 +195,7 @@ Access `/ja`: open `http://<IP>/ja` in the browser and save the JSON content.
 If your OpenSprinkler v3.x cannot connect to your Wi-Fi, check the following:
 
 1. **Check the mode**: is the controller still in **AP mode**? (LCD shows 4 lines, fast-blinking dot). If yes: follow the Wi-Fi configuration steps in the quick start guide.
-2. **Router/SSID/password changed?** Perform a [[EN-Schnellstart#step-7-wi-fi-reset-if-needed|Wi-Fi reset]].
+2. **Router/SSID/password changed?** Perform a [Wi-Fi reset](EN-Schnellstart#step-7-wi-fi-reset-if-needed).
 3. **Router compatibility checklist** (required by ESP8266/ESP32):
 
 | Setting | Recommendation |

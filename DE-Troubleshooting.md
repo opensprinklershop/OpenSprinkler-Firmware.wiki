@@ -195,7 +195,7 @@ Auf `/ja` zugreifen: `http://<IP>/ja` im Browser aufrufen und den JSON-Inhalt sp
 Falls Ihr OpenSprinkler v3.x sich nicht mit Ihrem WLAN verbinden kann, prüfen Sie:
 
 1. **Modus prüfen**: Befindet sich der Controller noch im **AP-Modus**? (LCD zeigt 4 Zeilen, schnell blinkender Punkt). Falls ja: WLAN-Konfiguration aus der Schnellstartanleitung folgen.
-2. **Router/SSID/Passwort geändert?** [[DE-Schnellstart#schritt-7-wlan-reset-falls-nötig|WLAN-Reset]] durchführen.
+2. **Router/SSID/Passwort geändert?** [WLAN-Reset](DE-Schnellstart#schritt-7-wlan-reset-falls-nötig) durchführen.
 3. **Router-Kompatibilitäts-Checkliste** (ESP8266/ESP32 benötigt):
 
 | Einstellung | Empfehlung |

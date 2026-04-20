@@ -195,7 +195,7 @@ Accedi a `/ja`: apri `http://<IP>/ja` nel browser e salva il contenuto JSON.
 Se il tuo OpenSprinkler v3.x non riesce a collegarsi al Wi‑Fi, controlla:
 
 1. **Verifica la modalità**: il controller è ancora in **modalità AP**? (LCD mostra 4 righe, punto che lampeggia rapidamente). Se sì: segui la configurazione Wi‑Fi dalla guida rapida.
-2. **Router/SSID/password cambiati?** Esegui [[IT-Schnellstart#passaggio-7-reset-del-wi-fi-se-necessario|il reset del Wi‑Fi]].
+2. **Router/SSID/password cambiati?** Esegui [il reset del Wi‑Fi](IT-Schnellstart#passaggio-7-reset-del-wi-fi-se-necessario).
 3. **Checklist di compatibilità del router** (ESP8266/ESP32 richiede):
 
 | Impostazione | Consiglio |
