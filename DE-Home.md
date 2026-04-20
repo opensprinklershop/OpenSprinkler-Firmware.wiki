@@ -6,10 +6,12 @@
 
 | Sprache | Startseite |
 |---------|------------|
-| Deutsch | [[DE-Home|Deutsch]] |
-| English | [[EN-Home|English]] |
-| Français | [[FR-Home|Français]] |
-| Italiano | [[IT-Home|Italiano]] |
+| Deutsch | [[DE-So-funktionierts|Deutsch]] |
+| English | [[EN-So-funktionierts|English]] |
+| Français | [[FR-So-funktionierts|Français]] |
+| Italiano | [[IT-So-funktionierts|Italiano]] |
+
+**Direkter Einstieg:** [[DE-So-funktionierts|So funktioniert's]]
 
 Willkommen im offiziellen Wiki des **OpenSprinkler Firmware**-Projekts von [OpenSprinklerShop](https://opensprinklershop.de).
 

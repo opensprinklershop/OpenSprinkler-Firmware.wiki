@@ -1,6 +1,6 @@
 ## 🌍 Languages
 
-- [[DE-Home|Deutsch]]
-- [[EN-Home|English]]
-- [[FR-Home|Français]]
-- [[IT-Home|Italiano]]
+- [[DE-So-funktionierts|Deutsch]]
+- [[EN-So-funktionierts|English]]
+- [[FR-So-funktionierts|Français]]
+- [[IT-So-funktionierts|Italiano]]
