@@ -1,6 +1,6 @@
-## 🌍 Sprachen / Languages
+## 🌍 Languages
 
-- [[de/Home|Deutsch]]
-- [[en/Home|English]]
-- [[fr/Home|Français]]
-- [[it/Home|Italiano]]
+- [[DE-Home|Deutsch]]
+- [[EN-Home|English]]
+- [[FR-Home|Français]]
+- [[IT-Home|Italiano]]
