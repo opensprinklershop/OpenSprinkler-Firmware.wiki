@@ -2,6 +2,15 @@
 
 ![OpenSprinkler](https://opensprinkler.com/wp-content/uploads/2012/06/os-logo.png)
 
+## 🌍 Sprachversionen / Languages
+
+| Sprache | Startseite |
+|---------|------------|
+| Deutsch | [[Home]] |
+| English | [[Home-EN]] |
+| Français | [[Home-FR]] |
+| Italiano | [[Home-IT]] |
+
 Willkommen im offiziellen Wiki des **OpenSprinkler Firmware**-Projekts von [OpenSprinklerShop](https://opensprinklershop.de).
 
 OpenSprinkler ist ein quelloffener, webbasierter Bewässerungscontroller, der als vollwertiger Ersatz für herkömmliche Sprinklersteuerungen konzipiert wurde. Das Gerät bietet eine intuitive Weboberfläche, Fernzugriff, wetterbasierende Bewässerungsanpassung sowie umfangreiche Integrationsmöglichkeiten in Heimautomatisierungssysteme.

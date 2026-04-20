@@ -2,6 +2,14 @@
 
 ---
 
+## 🌍 Sprachen
+- [[Home]]
+- [[Home-EN]]
+- [[Home-FR]]
+- [[Home-IT]]
+
+---
+
 ## Einstieg
 - [So funktioniert's](So-funktionierts)
 - [[Schnellstart]]
