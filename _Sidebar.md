@@ -1,6 +1,6 @@
 ## 🌍 Languages
 
-- [[DE-So-funktionierts|Deutsch]]
-- [[EN-So-funktionierts|English]]
-- [[FR-So-funktionierts|Français]]
-- [[IT-So-funktionierts|Italiano]]
+- [[DE-Bedienoberfläche#bedienoberfläche|Deutsch]]
+- [[EN-Bedienoberfläche#user-interface|English]]
+- [[FR-Bedienoberfläche#interface-utilisateur|Français]]
+- [[IT-Bedienoberfläche#interfaccia-utente|Italiano]]
