@@ -1,4 +1,4 @@
-# OpenSprinkler Firmware Wiki
+# OpenSprinklerPro Firmware Wiki
 
 Choose a language / Sprache wählen / Choisissez une langue / Scegli una lingua.
 
