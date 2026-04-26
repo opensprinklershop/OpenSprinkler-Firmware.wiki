@@ -1,6 +1,3 @@
-## 🌍 Languages
+## Wiki
 
-- [Deutsch](DE-Bedienoberfläche#bedienoberfläche)
-- [English](EN-Bedienoberfläche#user-interface)
-- [Français](FR-Bedienoberfläche#interface-utilisateur)
-- [Italiano](IT-Bedienoberfläche#interfaccia-utente)
+The language selection is available on the main Home page.

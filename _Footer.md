@@ -1,2 +1,2 @@
 ---
-🌍 [DE](DE-Bedienoberfläche#bedienoberfläche) &nbsp;|&nbsp; [EN](EN-Bedienoberfläche#user-interface) &nbsp;|&nbsp; [FR](FR-Bedienoberfläche#interface-utilisateur) &nbsp;|&nbsp; [IT](IT-Bedienoberfläche#interfaccia-utente) &nbsp;|&nbsp; [opensprinklershop.de](https://opensprinklershop.de) &nbsp;|&nbsp; [Forum](https://opensprinkler.com/forums/) &nbsp;|&nbsp; [GitHub](https://github.com/opensprinklershop/OpenSprinkler-Firmware)
+Language selection on the main Home page &nbsp;|&nbsp; [opensprinklershop.de](https://opensprinklershop.de) &nbsp;|&nbsp; [Forum](https://opensprinkler.com/forums/) &nbsp;|&nbsp; [GitHub](https://github.com/opensprinklershop/OpenSprinkler-Firmware)

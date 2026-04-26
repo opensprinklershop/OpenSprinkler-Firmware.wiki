@@ -2,14 +2,9 @@
 
 ![OpenSprinkler](https://opensprinkler.com/wp-content/uploads/2012/06/os-logo.png)
 
-## 🌍 Sprache / Language
+## 🌍 Langue
 
-| Sprache | Startseite |
-|---------|------------|
-| Deutsch | [Deutsch](DE-Bedienoberfläche#bedienoberfläche) |
-| English | [English](EN-Bedienoberfläche#user-interface) |
-| Français | [Français](FR-Bedienoberfläche#interface-utilisateur) |
-| Italiano | [Italiano](IT-Bedienoberfläche#interfaccia-utente) |
+Cette page d’accueil ne renvoie que vers des pages wiki en français.
 
 **Accès direct :** [Interface utilisateur](FR-Bedienoberfläche#interface-utilisateur)
 
