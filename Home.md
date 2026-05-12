@@ -1,8 +1,9 @@
-# OpenSprinklerPro Firmware Wiki
+# OpenSprinklerShop Documentation
 
-Choose a language / Sprache wählen / Choisissez une langue / Scegli una lingua.
+Die Dokumentation wurde in das neue mehrsprachige Handbuch verschoben:
 
-- [Deutsch](DE-Bedienoberfläche#bedienoberfläche)
-- [English](EN-Bedienoberfläche#user-interface)
-- [Français](FR-Bedienoberfläche#interface-utilisateur)
-- [Italiano](IT-Bedienoberfläche#interfaccia-utente)
+**https://opensprinklershop.github.io/**
+
+The documentation has moved to the new multilingual manual:
+
+**https://opensprinklershop.github.io/**
